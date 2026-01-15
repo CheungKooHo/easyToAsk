@@ -1,0 +1,8 @@
+# 云函数配置文件（包含敏感信息）
+uniCloud-aliyun/cloudfunctions/aiExplain/config.js
+uniCloud-aliyun/cloudfunctions/*/config.js
+
+# 其他敏感文件
+*.env
+.env.local
+.env.*.local

@@ -1,0 +1,24 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/liuyao/cast",
+    "pages/liuyao/result",
+    "pages/liuyao/analysis",
+    "pages/gua64/cast",
+    "pages/gua64/result",
+    "pages/gua64/analysis",
+    "pages/bazi/cast",
+    "pages/bazi/result",
+    "pages/bazi/analysis",
+    "pages/qimen/cast",
+    "pages/qimen/result",
+    "pages/qimen/analysis"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "usingComponents": {}
+}

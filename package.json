@@ -1,0 +1,11 @@
+{
+  "name": "easyToAsk",
+  "version": "1.0.0",
+  "description": "易问 - 传统文化参考应用",
+  "dependencies": {
+    "@dcloudio/uni-ui": "^1.5.11",
+    "element-china-area-data": "^6.1.0",
+    "lunar-javascript": "^1.7.7",
+    "marked": "^4.0.0"
+  }
+}

@@ -1,0 +1,278 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+/* 表单卡片 */
+.form-card.data-v-f2b40c86 {
+  background: #ffffff;
+  border-radius: 20rpx;
+  padding: 40rpx 32rpx;
+  margin-bottom: 40rpx;
+  box-shadow: 0 4rpx 12rpx rgba(139, 69, 19, 0.08);
+  border: 2rpx solid rgba(212, 165, 116, 0.2);
+  position: relative;
+  overflow: hidden;
+  /* 表单区块 */
+}
+.form-card .form-section.data-v-f2b40c86 {
+  margin-bottom: 32rpx;
+  /* 表单行 */
+}
+.form-card .form-section .form-label.data-v-f2b40c86 {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  margin-bottom: 20rpx;
+  font-size: 30rpx;
+  color: #8b4513;
+  font-weight: 600;
+}
+.form-card .form-section .form-label .label-icon.data-v-f2b40c86 {
+  font-size: 32rpx;
+}
+.form-card .form-section .form-label .required-mark.data-v-f2b40c86 {
+  color: #ff4d4f;
+  font-size: 28rpx;
+}
+.form-card .form-section .form-row.data-v-f2b40c86 {
+  margin-bottom: 20rpx;
+  /* 输入框样式 */
+}
+.form-card .form-section .form-row .input-field.data-v-f2b40c86 {
+  width: 100%;
+  height: 80rpx;
+  line-height: 80rpx;
+  padding: 0 24rpx;
+  background: #faf8f3;
+  border: 2rpx solid rgba(212, 165, 116, 0.3);
+  border-radius: 12rpx;
+  font-size: 28rpx;
+  color: #5c3a21;
+  box-sizing: border-box;
+}
+.form-card .form-section .form-row .input-field.data-v-f2b40c86::-webkit-input-placeholder {
+  color: #b8a082;
+}
+.form-card .form-section .form-row .input-field.data-v-f2b40c86::placeholder {
+  color: #b8a082;
+}
+.form-card .form-section .form-row.data-v-f2b40c86:last-child {
+  margin-bottom: 0;
+}
+.form-card .form-section.data-v-f2b40c86:last-child {
+  margin-bottom: 0;
+}
+.form-card.data-v-f2b40c86::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 6rpx;
+  height: 100%;
+  background: linear-gradient(180deg, #d4a574, #c19a6b);
+}
+
+/* 已摇出的爻 */
+.yao-box.data-v-f2b40c86 {
+  margin-bottom: 60rpx;
+  padding: 0 20rpx;
+}
+.yao-box .yao-item.data-v-f2b40c86 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20rpx 24rpx;
+  margin-bottom: 16rpx;
+  background: #ffffff;
+  border-radius: 16rpx;
+  box-shadow: 0 2rpx 8rpx rgba(139, 69, 19, 0.06);
+  border: 2rpx solid rgba(212, 165, 116, 0.15);
+  transition: all 0.3s ease;
+}
+.yao-box .yao-item .yao-label.data-v-f2b40c86 {
+  font-size: 28rpx;
+  color: #8b4513;
+  font-weight: 600;
+  min-width: 80rpx;
+}
+.yao-box .yao-item .yao-symbol.data-v-f2b40c86 {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  /* 已摇出的铜钱展示 */
+  /* 动爻标记 */
+}
+.yao-box .yao-item .yao-symbol .yao-coins.data-v-f2b40c86 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16rpx;
+}
+.yao-box .yao-item .yao-symbol .yao-coins .yao-coin.data-v-f2b40c86 {
+  width: 60rpx;
+  height: 60rpx;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #d4a574 0%, #c19a6b 100%);
+  border: 3rpx solid #8b4513;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2rpx 6rpx rgba(139, 69, 19, 0.2);
+  position: relative;
+}
+.yao-box .yao-item .yao-symbol .yao-coins .yao-coin .yao-coin-face.data-v-f2b40c86 {
+  font-size: 20rpx;
+  font-weight: bold;
+  color: #5c3a21;
+  text-shadow: 1rpx 1rpx 2rpx rgba(0, 0, 0, 0.1);
+}
+.yao-box .yao-item .yao-symbol .yao-coins .yao-coin.coin-head.data-v-f2b40c86 {
+  background: linear-gradient(135deg, #f5d76e 0%, #d4a574 100%);
+}
+.yao-box .yao-item .yao-symbol .yao-coins .yao-coin.coin-tail.data-v-f2b40c86 {
+  background: linear-gradient(135deg, #c19a6b 0%, #a0825a 100%);
+}
+.yao-box .yao-item .yao-symbol .change-mark.data-v-f2b40c86 {
+  position: absolute;
+  top: -12rpx;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 28rpx;
+  color: #d4a574;
+  font-weight: bold;
+  background: rgba(255, 255, 255, 0.9);
+  width: 40rpx;
+  height: 40rpx;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2rpx 8rpx rgba(212, 165, 116, 0.3);
+  line-height: 1;
+}
+.yao-box .yao-item .yao-name.data-v-f2b40c86 {
+  font-size: 26rpx;
+  color: #9d7a5a;
+  min-width: 100rpx;
+  text-align: right;
+}
+.yao-box .yao-item-last.data-v-f2b40c86 {
+  border-color: rgba(212, 165, 116, 0.4);
+  box-shadow: 0 4rpx 12rpx rgba(139, 69, 19, 0.12);
+}
+
+/* 铜钱摇卦区域 */
+.coin-area.data-v-f2b40c86 {
+  background: #ffffff;
+  border-radius: 24rpx;
+  padding: 50rpx 40rpx;
+  box-shadow: 0 4rpx 16rpx rgba(139, 69, 19, 0.1);
+  border: 2rpx solid rgba(212, 165, 116, 0.2);
+  margin-bottom: 40rpx;
+  /* 摇卦按钮 */
+}
+.coin-area .coin-title.data-v-f2b40c86 {
+  font-size: 32rpx;
+  color: #8b4513;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 40rpx;
+  letter-spacing: 2rpx;
+}
+.coin-area .coins-container.data-v-f2b40c86 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30rpx;
+  margin-bottom: 50rpx;
+}
+.coin-area .coins-container .coin.data-v-f2b40c86 {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #d4a574 0%, #c19a6b 100%);
+  border: 4rpx solid #8b4513;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4rpx 12rpx rgba(139, 69, 19, 0.2);
+  position: relative;
+  transition: all 0.3s ease;
+}
+.coin-area .coins-container .coin .coin-face.data-v-f2b40c86 {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #5c3a21;
+  text-shadow: 1rpx 1rpx 2rpx rgba(0, 0, 0, 0.1);
+}
+.coin-area .coins-container .coin-rotating.data-v-f2b40c86 {
+  animation: coinRotate-f2b40c86 0.15s infinite;
+}
+@keyframes coinRotate-f2b40c86 {
+0% {
+    transform: rotateY(0deg);
+}
+50% {
+    transform: rotateY(180deg);
+}
+100% {
+    transform: rotateY(360deg);
+}
+}
+.coin-area .coins-container .coin-head.data-v-f2b40c86 {
+  background: linear-gradient(135deg, #f5d76e 0%, #d4a574 100%);
+}
+.coin-area .coins-container .coin-tail.data-v-f2b40c86 {
+  background: linear-gradient(135deg, #c19a6b 0%, #a0825a 100%);
+}
+.coin-area .cast-btn.data-v-f2b40c86 {
+  width: 100%;
+  height: 88rpx;
+  background: linear-gradient(135deg, #d4a574 0%, #c19a6b 100%);
+  color: #ffffff;
+  font-size: 32rpx;
+  font-weight: 600;
+  border-radius: 16rpx;
+  border: none;
+  box-shadow: 0 4rpx 12rpx rgba(212, 165, 116, 0.3);
+  letter-spacing: 4rpx;
+  transition: all 0.3s ease;
+}
+.coin-area .cast-btn.data-v-f2b40c86:active {
+  transform: scale(0.98);
+  box-shadow: 0 2rpx 8rpx rgba(212, 165, 116, 0.4);
+}
+.coin-area .cast-btn[disabled].data-v-f2b40c86 {
+  opacity: 0.6;
+  background: linear-gradient(135deg, #b8a082 0%, #9d7a5a 100%);
+}
+.coin-area .finish-btn.data-v-f2b40c86 {
+  background: linear-gradient(135deg, #8b4513 0%, #6b3410 100%);
+  box-shadow: 0 4rpx 12rpx rgba(139, 69, 19, 0.3);
+}
+.coin-area .finish-btn.data-v-f2b40c86:active {
+  box-shadow: 0 2rpx 8rpx rgba(139, 69, 19, 0.4);
+}
