@@ -17,7 +17,7 @@ const _sfc_main = {
     const cast = () => {
       if (!canSubmit.value) {
         common_vendor.index.showToast({
-          title: "请输入所问事项",
+          title: "请输入学习主题",
           icon: "none"
         });
         return;
@@ -54,7 +54,7 @@ const _sfc_main = {
       if (!resultGua.value) {
         common_vendor.index.__f__("warn", "at pages/gua64/cast.vue:166", "resultGua 为空");
         common_vendor.index.showToast({
-          title: "请先摇签",
+          title: "请先随机抽取",
           icon: "none"
         });
         return;

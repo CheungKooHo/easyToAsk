@@ -3,7 +3,7 @@
     <!-- 顶部标题区域 -->
     <view class="header">
       <view class="title">易问</view>
-      <view class="subtitle">传统文化参考 · 理性解读</view>
+      <view class="subtitle">传统文化学习 · 知识探索</view>
       <view class="divider"></view>
     </view>
 
@@ -12,8 +12,8 @@
       <view class="item" @click="go('liuyao')">
         <view class="item-icon">☰</view>
         <view class="item-content">
-          <view class="item-name">六爻起卦</view>
-          <view class="item-desc">一事一问 · 即刻起卦</view>
+          <view class="item-name">六爻易经</view>
+          <view class="item-desc">学习易经卦象 · 了解传统智慧</view>
         </view>
         <view class="item-arrow">›</view>
       </view>
@@ -22,7 +22,7 @@
         <view class="item-icon">☷</view>
         <view class="item-content">
           <view class="item-name">六十四卦</view>
-          <view class="item-desc">卦象推演 · 明理知变</view>
+          <view class="item-desc">探索卦象含义 · 研读易经文化</view>
         </view>
         <view class="item-arrow">›</view>
       </view>
@@ -30,8 +30,8 @@
       <view class="item" @click="go('bazi')">
         <view class="item-icon">-</view>
         <view class="item-content">
-          <view class="item-name">八字排盘</view>
-          <view class="item-desc">命盘分析 · 自我认知</view>
+          <view class="item-name">天干地支</view>
+          <view class="item-desc">学习历法知识 · 了解阴阳五行</view>
         </view>
         <view class="item-arrow">›</view>
       </view>
@@ -39,8 +39,8 @@
       <view class="item" @click="go('qimen')">
         <view class="item-icon">☯</view>
         <view class="item-content">
-          <view class="item-name">奇门遁甲</view>
-          <view class="item-desc">时空推演 · 趋利避害</view>
+          <view class="item-name">奇门九宫</view>
+          <view class="item-desc">研究方位学说 · 探索术数文化</view>
         </view>
         <view class="item-arrow">›</view>
       </view>
@@ -49,7 +49,7 @@
         <view class="item-icon">🎧</view>
         <view class="item-content">
           <view class="item-name">联系客服</view>
-          <view class="item-desc">真人解读 · 深度详批</view>
+          <view class="item-desc">文化交流 · 学习咨询</view>
         </view>
         <view class="item-arrow">›</view>
       </button>
@@ -58,7 +58,7 @@
     <!-- 底部说明 -->
     <view class="footer">
       <view class="footer-line"></view>
-      <view class="footer-text">本内容基于传统文化生成，仅供参考</view>
+      <view class="footer-text">传统文化知识学习，仅供学术研究参考</view>
     </view>
   </view>
 </template>

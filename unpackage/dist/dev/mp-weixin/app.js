@@ -2,6 +2,7 @@
 Object.defineProperty(exports, Symbol.toStringTag, { value: "Module" });
 const common_vendor = require("./common/vendor.js");
 if (!Math) {
+  "./pages/welcome/welcome.js";
   "./pages/index/index.js";
   "./pages/liuyao/cast.js";
   "./pages/liuyao/result.js";

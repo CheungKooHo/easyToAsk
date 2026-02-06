@@ -2,25 +2,25 @@
   <view class="page">
     <!-- 顶部标题区域 -->
     <view class="header">
-      <view class="title">奇门遁甲</view>
-      <view class="subtitle">时空推演 · 趋吉避凶</view>
+      <view class="title">奇门九宫学习</view>
+      <view class="subtitle">学习方位学说 · 了解术数</view>
       <view class="divider"></view>
     </view>
 
     <!-- 输入表单 -->
     <view class="form-card">
-      <!-- 所问事项 -->
+      <!-- 学习主题 -->
       <view class="form-section">
         <view class="form-label">
           <text class="label-icon">📝</text>
-          <text>所问事项</text>
+          <text>学习主题</text>
           <text class="required-mark">*</text>
         </view>
         <view class="form-row">
           <input
             v-model="matter"
             type="text"
-            placeholder="请输入所问事项"
+            placeholder="请输入学习主题"
             class="input-field"
             maxlength="20"
           />
@@ -58,17 +58,17 @@
       </view>
     </view>
 
-    <!-- 即刻起盘按钮 -->
+    <!-- 生成九宫图按钮 -->
     <view class="btn-area">
       <button class="cast-btn" :disabled="!canSubmit" @click="startPaiPan">
-        <text>即刻起盘</text>
+        <text>生成九宫图</text>
       </button>
     </view>
 
     <!-- 底部说明 -->
     <view class="footer">
       <view class="footer-line"></view>
-      <view class="footer-text">本内容基于传统文化生成，仅供参考</view>
+      <view class="footer-text">传统文化知识学习，仅供学术研究参考</view>
     </view>
   </view>
 </template>
@@ -103,7 +103,7 @@ const getCurrentDateTime = () => {
 const startPaiPan = () => {
   if (!canSubmit.value) {
     uni.showToast({
-      title: "请输入所问事项",
+      title: "请输入学习主题",
       icon: "none",
     });
     return;

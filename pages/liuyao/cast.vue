@@ -2,25 +2,25 @@
   <view class="page">
     <!-- 顶部标题 -->
     <view class="header">
-      <view class="title">六爻起卦</view>
-      <view class="subtitle">三枚铜钱 · 诚心起卦</view>
+      <view class="title">六爻易经学习</view>
+      <view class="subtitle">学习传统卦象 · 体验文化</view>
       <view class="divider"></view>
     </view>
 
     <!-- 输入表单 -->
     <view class="form-card">
-      <!-- 所问事项 -->
+      <!-- 学习主题 -->
       <view class="form-section">
         <view class="form-label">
           <text class="label-icon">📝</text>
-          <text>所问事项</text>
+          <text>学习主题</text>
           <text class="required-mark">*</text>
         </view>
         <view class="form-row">
           <input
             v-model="matter"
             type="text"
-            placeholder="请输入所问事项"
+            placeholder="请输入学习主题"
             class="input-field"
             maxlength="20"
           />
@@ -95,27 +95,27 @@
           </view>
         </view>
 
-        <!-- 摇卦按钮 -->
+        <!-- 模拟操作按钮 -->
         <button
           class="cast-btn"
           :disabled="isCasting || !canSubmit"
           @click="cast"
         >
-          <text v-if="!isCasting">摇 卦</text>
-          <text v-else>摇卦中...</text>
+          <text v-if="!isCasting">模拟操作</text>
+          <text v-else>操作中...</text>
         </button>
       </view>
 
       <!-- 完成按钮 -->
       <button v-else class="cast-btn finish-btn" @click="finish">
-        开始排盘
+        查看卦象
       </button>
     </view>
 
     <!-- 底部说明 -->
     <view class="footer">
       <view class="footer-line"></view>
-      <view class="footer-text">诚心起卦，理性参考</view>
+      <view class="footer-text">传统文化学习，仅供参考</view>
     </view>
   </view>
 </template>
@@ -165,7 +165,7 @@ const getYaoType = (coinResults) => {
 const cast = () => {
   if (!canSubmit.value) {
     uni.showToast({
-      title: "请输入所问事项",
+      title: "请输入学习主题",
       icon: "none",
     });
     return;

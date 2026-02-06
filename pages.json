@@ -1,81 +1,88 @@
 {
 	"pages": [
 		{
+			"path": "pages/welcome/welcome",
+			"style": {
+				"navigationBarTitleText": "易问 · 传统文化学习",
+				"navigationStyle": "custom"
+			}
+		},
+		{
 			"path": "pages/index/index",
 			"style": {
-				"navigationBarTitleText": "易问 · 传统文化参考"
+				"navigationBarTitleText": "易问 · 传统文化学习"
 			}
 		},
 		{
 			"path": "pages/liuyao/cast",
 			"style": {
-				"navigationBarTitleText": "六爻起卦"
+				"navigationBarTitleText": "六爻易经学习"
 			}
 		},
 		{
 			"path": "pages/liuyao/result",
 			"style": {
-				"navigationBarTitleText": "六爻卦象"
+				"navigationBarTitleText": "卦象展示"
 			}
 		},
 		{
 			"path": "pages/liuyao/analysis",
 			"style": {
-				"navigationBarTitleText": "六爻解析"
+				"navigationBarTitleText": "卦象学习"
 			}
 		},
 		{
 			"path": "pages/gua64/cast",
 			"style": {
-				"navigationBarTitleText": "六十四卦"
+				"navigationBarTitleText": "六十四卦学习"
 			}
 		},
 		{
 			"path": "pages/gua64/result",
 			"style": {
-				"navigationBarTitleText": "卦象结果"
+				"navigationBarTitleText": "卦象展示"
 			}
 		},
 		{
 			"path": "pages/gua64/analysis",
 			"style": {
-				"navigationBarTitleText": "卦象解读"
+				"navigationBarTitleText": "卦象研读"
 			}
 		},
 		{
 			"path": "pages/bazi/cast",
 			"style": {
-				"navigationBarTitleText": "八字排盘"
+				"navigationBarTitleText": "天干地支学习"
 			}
 		},
 		{
 			"path": "pages/bazi/result",
 			"style": {
-				"navigationBarTitleText": "命盘结果"
+				"navigationBarTitleText": "历法展示"
 			}
 		},
 		{
 			"path": "pages/bazi/analysis",
 			"style": {
-				"navigationBarTitleText": "命盘解析"
+				"navigationBarTitleText": "五行研读"
 			}
 		},
 		{
 			"path": "pages/qimen/cast",
 			"style": {
-				"navigationBarTitleText": "奇门遁甲"
+				"navigationBarTitleText": "奇门九宫学习"
 			}
 		},
 		{
 			"path": "pages/qimen/result",
 			"style": {
-				"navigationBarTitleText": "奇门排盘"
+				"navigationBarTitleText": "九宫展示"
 			}
 		},
 		{
 			"path": "pages/qimen/analysis",
 			"style": {
-				"navigationBarTitleText": "奇门解析"
+				"navigationBarTitleText": "术数研读"
 			}
 		}
 	],

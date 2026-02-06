@@ -3,7 +3,7 @@
     <!-- 顶部标题 -->
     <view class="header">
       <view class="title">奇门排盘</view>
-      <view class="subtitle">时空推演 · 趋吉避凶</view>
+      <view class="subtitle">传统文化 · 学习参考</view>
       <view class="divider"></view>
     </view>
 
@@ -153,18 +153,18 @@
     <view class="btn-area">
       <view class="btn-tip" v-if="rewardType === 'ad'">
         <text class="tip-icon">📺</text>
-        <text class="tip-text">观看视频后即可解析</text>
+        <text class="tip-text">观看视频后即可查看分析</text>
       </view>
       <view class="btn-tip" v-else>
         <text class="tip-icon">📮</text>
-        <text class="tip-text">分享好友后即可解析</text>
+        <text class="tip-text">分享好友后即可查看分析</text>
       </view>
       <button
         v-if="rewardType === 'ad'"
         class="analysis-btn"
         @click="goAnalysis"
       >
-        <text class="btn-text">奇门解析</text>
+        <text class="btn-text">查看分析</text>
         <text class="btn-icon">›</text>
       </button>
       <button
@@ -174,7 +174,7 @@
         @click="goAnalysis"
         id="share-btn"
       >
-        <text class="btn-text">奇门解析</text>
+        <text class="btn-text">查看分析</text>
         <text class="btn-icon">›</text>
       </button>
     </view>
@@ -182,7 +182,7 @@
     <!-- 底部说明 -->
     <view class="footer">
       <view class="footer-line"></view>
-      <view class="footer-text">本内容基于传统文化生成，仅供参考</view>
+      <view class="footer-text">本内容基于传统文化知识展示，仅供娱乐学习参考，不具有预测功能</view>
     </view>
   </view>
 </template>

@@ -29,7 +29,7 @@ const _sfc_main = {
     const cast = () => {
       if (!canSubmit.value) {
         common_vendor.index.showToast({
-          title: "请输入所问事项",
+          title: "请输入学习主题",
           icon: "none"
         });
         return;

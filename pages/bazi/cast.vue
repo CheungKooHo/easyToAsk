@@ -2,8 +2,8 @@
   <view class="page">
     <!-- 顶部标题区域 -->
     <view class="header">
-      <view class="title">八字排盘</view>
-      <view class="subtitle">命盘分析 · 自我认知</view>
+      <view class="title">天干地支学习</view>
+      <view class="subtitle">学习历法知识 · 了解五行</view>
       <view class="divider"></view>
     </view>
 
@@ -99,17 +99,17 @@
       </view>
     </view>
 
-    <!-- 开始排盘按钮 -->
+    <!-- 生成历法信息按钮 -->
     <view class="btn-area">
       <button class="cast-btn" :disabled="!canSubmit" @click="startPaiPan">
-        <text>开始排盘</text>
+        <text>生成历法信息</text>
       </button>
     </view>
 
     <!-- 底部说明 -->
     <view class="footer">
       <view class="footer-line"></view>
-      <view class="footer-text">本内容基于传统文化生成，仅供参考</view>
+      <view class="footer-text">传统文化知识学习，仅供学术研究参考</view>
     </view>
   </view>
 </template>

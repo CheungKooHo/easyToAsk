@@ -2,8 +2,8 @@
   <view class="page">
     <!-- 顶部标题 -->
     <view class="header">
-      <view class="title">六十四卦</view>
-      <view class="subtitle">摇签起卦 · 明理知变</view>
+      <view class="title">六十四卦学习</view>
+      <view class="subtitle">学习卦象含义 · 了解文化</view>
       <view class="divider"></view>
     </view>
 
@@ -48,18 +48,18 @@
 
     <!-- 输入表单 -->
     <view class="form-card">
-      <!-- 所问事项 -->
+      <!-- 学习主题 -->
       <view class="form-section">
         <view class="form-label">
           <text class="label-icon">📝</text>
-          <text>所问事项</text>
+          <text>学习主题</text>
           <text class="required-mark">*</text>
         </view>
         <view class="form-row">
           <input
             v-model="matter"
             type="text"
-            placeholder="请输入所问事项"
+            placeholder="请输入学习主题"
             class="input-field"
             maxlength="20"
           />
@@ -67,7 +67,7 @@
       </view>
     </view>
 
-    <!-- 摇卦按钮 -->
+    <!-- 随机抽取按钮 -->
     <view class="btn-area">
       <button
         v-if="!resultGua"
@@ -75,8 +75,8 @@
         :disabled="isShaking || !canSubmit"
         @click="cast"
       >
-        <text v-if="!isShaking">摇 签</text>
-        <text v-else>摇签中...</text>
+        <text v-if="!isShaking">随机抽取</text>
+        <text v-else>抽取中...</text>
       </button>
       <button
         v-else
@@ -84,14 +84,14 @@
         @click.stop="viewResult"
         @tap.stop="viewResult"
       >
-        查看卦辞
+        查看卦象说明
       </button>
     </view>
 
     <!-- 底部说明 -->
     <view class="footer">
       <view class="footer-line"></view>
-      <view class="footer-text">诚心摇签，理性参考</view>
+      <view class="footer-text">传统文化学习，仅供参考</view>
     </view>
   </view>
 </template>
@@ -118,7 +118,7 @@ const getAllGuas = () => {
 const cast = () => {
   if (!canSubmit.value) {
     uni.showToast({
-      title: "请输入所问事项",
+      title: "请输入学习主题",
       icon: "none",
     });
     return;
@@ -165,7 +165,7 @@ const viewResult = () => {
   if (!resultGua.value) {
     console.warn("resultGua 为空");
     uni.showToast({
-      title: "请先摇签",
+      title: "请先随机抽取",
       icon: "none",
     });
     return;

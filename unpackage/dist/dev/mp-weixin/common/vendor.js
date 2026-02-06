@@ -6990,9 +6990,9 @@ function isConsoleWritable() {
   return isWritable;
 }
 function initRuntimeSocketService() {
-  const hosts = "127.0.0.1,192.168.0.102";
+  const hosts = "127.0.0.1,192.168.1.89";
   const port = "8090";
-  const id = "mp-weixin_oCGedm";
+  const id = "mp-weixin_W_CIB6";
   const lazy = typeof swan !== "undefined";
   let restoreError = lazy ? () => {
   } : initOnError();
@@ -7940,81 +7940,88 @@ const createSubpackageApp = initCreateSubpackageApp();
 }
 const pages = [
   {
+    path: "pages/welcome/welcome",
+    style: {
+      navigationBarTitleText: "易问 · 传统文化学习",
+      navigationStyle: "custom"
+    }
+  },
+  {
     path: "pages/index/index",
     style: {
-      navigationBarTitleText: "易问 · 传统文化参考"
+      navigationBarTitleText: "易问 · 传统文化学习"
     }
   },
   {
     path: "pages/liuyao/cast",
     style: {
-      navigationBarTitleText: "六爻起卦"
+      navigationBarTitleText: "六爻易经学习"
     }
   },
   {
     path: "pages/liuyao/result",
     style: {
-      navigationBarTitleText: "六爻卦象"
+      navigationBarTitleText: "卦象展示"
     }
   },
   {
     path: "pages/liuyao/analysis",
     style: {
-      navigationBarTitleText: "六爻解析"
+      navigationBarTitleText: "卦象学习"
     }
   },
   {
     path: "pages/gua64/cast",
     style: {
-      navigationBarTitleText: "六十四卦"
+      navigationBarTitleText: "六十四卦学习"
     }
   },
   {
     path: "pages/gua64/result",
     style: {
-      navigationBarTitleText: "卦象结果"
+      navigationBarTitleText: "卦象展示"
     }
   },
   {
     path: "pages/gua64/analysis",
     style: {
-      navigationBarTitleText: "卦象解读"
+      navigationBarTitleText: "卦象研读"
     }
   },
   {
     path: "pages/bazi/cast",
     style: {
-      navigationBarTitleText: "八字排盘"
+      navigationBarTitleText: "天干地支学习"
     }
   },
   {
     path: "pages/bazi/result",
     style: {
-      navigationBarTitleText: "命盘结果"
+      navigationBarTitleText: "历法展示"
     }
   },
   {
     path: "pages/bazi/analysis",
     style: {
-      navigationBarTitleText: "命盘解析"
+      navigationBarTitleText: "五行研读"
     }
   },
   {
     path: "pages/qimen/cast",
     style: {
-      navigationBarTitleText: "奇门遁甲"
+      navigationBarTitleText: "奇门九宫学习"
     }
   },
   {
     path: "pages/qimen/result",
     style: {
-      navigationBarTitleText: "奇门排盘"
+      navigationBarTitleText: "九宫展示"
     }
   },
   {
     path: "pages/qimen/analysis",
     style: {
-      navigationBarTitleText: "奇门解析"
+      navigationBarTitleText: "术数研读"
     }
   }
 ];
@@ -8362,7 +8369,7 @@ class S {
 function T(e2) {
   return e2 && "string" == typeof e2 ? JSON.parse(e2) : e2;
 }
-const b = true, E = "mp-weixin", A = T(define_process_env_UNI_SECURE_NETWORK_CONFIG_default), P = E, C = T('{"address":["127.0.0.1","192.168.0.102"],"servePort":7001,"debugPort":9000,"initialLaunchType":"remote","skipFiles":["<node_internals>/**","/Applications/HBuilderX.app/Contents/HBuilderX/plugins/unicloud/**/*.js"]}'), O = T('[{"provider":"aliyun","spaceName":"easy-to-ask","spaceId":"mp-39faeaa3-b4ca-438a-b160-84fff21713ef","clientSecret":"db+Zgd+p0yWSQNRYAfn2FQ==","endpoint":"https://api.next.bspapp.com"}]') || [];
+const b = true, E = "mp-weixin", A = T(define_process_env_UNI_SECURE_NETWORK_CONFIG_default), P = E, C = T('{"address":["127.0.0.1","192.168.1.89"],"servePort":7001,"debugPort":9000,"initialLaunchType":"remote","skipFiles":["<node_internals>/**","/Applications/HBuilderX-Alpha.app/Contents/HBuilderX/plugins/unicloud/**/*.js"]}'), O = T('[{"provider":"aliyun","spaceName":"easy-to-ask","spaceId":"mp-39faeaa3-b4ca-438a-b160-84fff21713ef","clientSecret":"db+Zgd+p0yWSQNRYAfn2FQ==","endpoint":"https://api.next.bspapp.com"}]') || [];
 let N = "";
 try {
   N = "__UNI__B21FC8F";
